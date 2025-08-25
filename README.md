@@ -1,6 +1,6 @@
 # Daily Word Generator (AI-Powered)
 
-This project is a **full-stack backend service** built using **FastAPI** and **Firebase Firestore** that allows users to sign up, log in, and generate AI-powered word content based on their job title. The system ensures secure user authentication using JWT tokens and bcrypt for password hashing. It integrates an LLM-based word generation engine to provide personalized content daily.
+This project is a **full-stack backend service** built using **NodeJs** and **Firebase Firestore** that allows users to sign up, log in, and generate AI-powered word content based on their job title. The system ensures secure user authentication using JWT tokens and bcrypt for password hashing. It integrates an LLM-based word generation engine to provide personalized content daily.
 
 ## 🚀 Features
 
@@ -27,7 +27,7 @@ This project is a **full-stack backend service** built using **FastAPI** and **F
 
 ## 🛠️ Tech Stack
 
-* **Backend Framework**: FastAPI
+* **Backend Framework**: nodejs
 * **Database**: Firebase Firestore
 * **Authentication**: OAuth2 + JWT
 * **Password Security**: Passlib (`bcrypt`)
